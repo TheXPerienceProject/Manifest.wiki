@@ -6,9 +6,12 @@
       lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z-dev ccache \
       libgl1-mesa-dev libxml2-utils xsltproc unzip \
       curl flex git  libesd0-dev liblz4-tool libncurses5-dev \
-      libsdl1.2-dev libwxgtk3.0-dev libxml2  lzop maven pngcrush \
+      libsdl1.2-dev libwxgtk3.0-dev libxml2 \
       schedtool squashfs-tools xsltproc zip zlib1g-dev lib32readline6-dev \
-      g++-multilib gcc-multilib lib32ncurses5-dev lib32z1-dev openjdk-8-jdk
+      g++-multilib gcc-multilib lib32ncurses5-dev lib32z1-dev openjdk-11-jdk
   
-#maybe in some servers you need bc so do
+# In ubuntu 18.04 these files can't be found
+      maven pngcrush libesd0-dev liblz4-tool libwxgtk3.0-dev lzop schedtool
+
+# maybe in some servers you need bc so do
       $ sudo aptitude install bc
