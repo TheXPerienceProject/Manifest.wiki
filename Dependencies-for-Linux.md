@@ -1,7 +1,7 @@
 ### Download all required files for build ###
 
 # download all required files
-      $ sudo apt-get install git-core gnupg flex bison libgoogle-perftools-dev libtcmalloc-minimal4 libgoogle-perftools4 \ 
+      $ sudo apt-get install git gnupg flex bison libgoogle-perftools-dev libtcmalloc-minimal4 libgoogle-perftools4 \
       build-essential zip curl zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 \
       lib32ncurses5-dev x11proto-core-dev libx11-dev lib32z1-dev ccache \
       libgl1-mesa-dev libxml2-utils xsltproc unzip \
