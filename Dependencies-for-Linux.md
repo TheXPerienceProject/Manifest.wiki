@@ -14,4 +14,4 @@
     libwxgtk3.0-dev → libwxgtk2.8-de
 
 # For Ubuntu versions like 19.04
-    sudo apt install libtinfo5
+    sudo apt install libtinfo5 libncurses5
