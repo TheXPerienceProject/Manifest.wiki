@@ -11,7 +11,10 @@
   
 
 # For Ubuntu versions older than 16.04 (xenial), substitute:
-    libwxgtk3.0-dev → libwxgtk2.8-de
+    libwxgtk3.0-dev → libwxgtk2.8-dev
+
+# For ubuntu 20.04 LTS
+    libwxgtk3.0-dev → libwxgtk3.0-gtk3-dev
 
 # For Ubuntu versions like 19.04
     sudo apt install libtinfo5 libncurses5
