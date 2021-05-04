@@ -18,3 +18,6 @@
 
 # For Ubuntu versions like 19.04
     sudo apt install libtinfo5 libncurses5
+
+# To fix GnuTLS recv error
+    gnutls-bin
