@@ -29,3 +29,8 @@
     sudo pacman -Sy base-devel multilib-devel gcc repo git gnupg gperf sdl wxgtk2 squashfs-tools curl ncurses zlib schedtool perl-switch zip unzip \
     libxslt bc rsync ccache lib32-zlib lib32-ncurses lib32-readline lzop pngcrush imagemagick libxml2 lz4 wxgtk3 mesa libx11 libxslt fontconfig \
     lib32-zlib
+
+
+# To install ncurses
+    gpg --keyserver keyserver.ubuntu.com --recv-keys 702353E0F7E48EDB
+    yay -S ncurses5-compat-libs
