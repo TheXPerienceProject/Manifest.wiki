@@ -9,7 +9,7 @@
       libgl1-mesa-dev libxml2-utils xsltproc unzip curl flex git lib32ncurses-dev libsdl1.2-dev \
       libxml2 squashfs-tools xsltproc zip zlib1g-dev lib32readline-dev g++-multilib gcc-multilib \
       lib32z1-dev openjdk-11-jdk openjdk-8-jdk ccache bc gperf imagemagick liblz4-tool \
-      libssl-dev libwxgtk3.0 lzop pngcrush rsync schedtool python python-is-python2
+      libssl-dev libwxgtk3.0 lzop pngcrush rsync schedtool python python-is-python3
   
 
 ## For Ubuntu versions older than 16.04 (xenial), substitute:
