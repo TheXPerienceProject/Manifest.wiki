@@ -22,8 +22,8 @@
     sudo apt install libtinfo5 libncurses5
 
 ## For ubuntu 22.04 LTS
-    sudo apt-get install git gnupg flex bison build-essential zip curl zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 libncurses5 lib32ncurses-dev  
-    x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig zipalign 7zip  lzop pngcrush rsync schedtool  
+    sudo apt-get install git gnupg flex bison build-essential zip curl zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 libncurses5 lib32ncurses-dev \ 
+    x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig zipalign 7zip  lzop pngcrush rsync schedtool \
     python-is-python3 ccache bc liblz4-tool
 
 ## To fix GnuTLS recv error
