@@ -26,6 +26,9 @@
     x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig zipalign 7zip  lzop pngcrush rsync schedtool \
     python-is-python3 ccache bc liblz4-tool
 
+## For ubuntu 22.04 LTS
+    sudo apt-get install libssl-dev
+
 ## To fix GnuTLS recv error
     gnutls-bin
 
