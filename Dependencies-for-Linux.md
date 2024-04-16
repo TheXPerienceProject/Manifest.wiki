@@ -3,7 +3,7 @@
 # Ubuntu required packages
 
 ## download all required files
-      $ sudo apt-get install git gnupg flex bison libgoogle-perftools-dev libtcmalloc-minimal4 \
+      $ sudo apt-get install git git-lfs gnupg flex bison libgoogle-perftools-dev libtcmalloc-minimal4 \
       libgoogle-perftools4 build-essential zip curl gcc-multilib g++-multilib \
       libc6-dev-i386 lib32ncurses5-dev libncursesw5-dev x11proto-core-dev libx11-dev lib32z1-dev \
       libgl1-mesa-dev libxml2-utils xsltproc unzip curl flex git lib32ncurses-dev libsdl1.2-dev \
@@ -22,12 +22,20 @@
     sudo apt install libtinfo5 libncurses5
 
 ## For ubuntu 22.04 LTS
-    sudo apt-get install git gnupg flex bison build-essential zip curl zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 libncurses5 lib32ncurses-dev \
+    sudo apt-get install git git-lfs gnupg flex bison build-essential zip curl zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 libncurses5 lib32ncurses-dev \
     x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig zipalign 7zip  lzop pngcrush rsync schedtool \
     python-is-python3 ccache bc liblz4-tool
 
 ## For ubuntu 23.04 LTS
     sudo apt-get install libssl-dev
+
+## For ubuntu 23.10
+    sudo apt-get install git git-lfs gnupg flex bison build-essential zip curl zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 libncurses5-dev lib32ncurses-dev \
+    x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig zipalign 7zip  lzop pngcrush rsync schedtool \
+    python-is-python3 ccache bc liblz4-tool
+
+    sudo ln -s /usr/lib/libncursesw.so.6 /usr/lib/libncurses.so.5
+    sudo ln -s /usr/lib/libncursesw.so.6 /usr/lib/libtinfo.so.5
 
 ## To fix GnuTLS recv error
     gnutls-bin
