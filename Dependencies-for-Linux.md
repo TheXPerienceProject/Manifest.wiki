@@ -34,8 +34,10 @@
     x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig zipalign 7zip  lzop pngcrush rsync schedtool \
     python-is-python3 ccache bc liblz4-tool
 
-    sudo ln -s /usr/lib/libncursesw.so.6 /usr/lib/libncurses.so.5
-    sudo ln -s /usr/lib/libncursesw.so.6 /usr/lib/libtinfo.so.5
+    sudo ln -s /usr/lib32/libncurses.so.6.4 /usr/lib32/libncurses.so.5
+    sudo ln -s /usr/lib/x86_64-linux-gnu/libncurses.so.6.4 /usr/lib/x86_64-linux-gnu/libncurses.so.5
+    sudo ln -s /usr/lib32/libtinfo.so.6.4 /usr/lib32/libtinfo.so.5
+    sudo ln -s /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4 /usr/lib/x86_64-linux-gnu/libtinfo.so.5
 
 ## To fix GnuTLS recv error
     gnutls-bin
