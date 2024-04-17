@@ -30,8 +30,8 @@
     sudo apt-get install libssl-dev
 
 ## For ubuntu 23.10
-    sudo apt-get install git git-lfs gnupg flex bison build-essential zip curl zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 libncurses5-dev lib32ncurses-dev \
-    x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig zipalign 7zip  lzop pngcrush rsync schedtool \
+    sudo apt-get install git git-lfs gnupg flex bison build-essential zip curl zlib1g-dev gcc-multilib g++-multilib libc6-dev-i386 \
+    x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig zipalign 7zip lzop pngcrush rsync schedtool \
     python-is-python3 ccache bc liblz4-tool
 
     sudo ln -s /usr/lib32/libncurses.so.6.4 /usr/lib32/libncurses.so.5
