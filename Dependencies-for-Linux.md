@@ -38,6 +38,9 @@
     sudo ln -s /usr/lib/x86_64-linux-gnu/libncurses.so.6.4 /usr/lib/x86_64-linux-gnu/libncurses.so.5
     sudo ln -s /usr/lib32/libtinfo.so.6.4 /usr/lib32/libtinfo.so.5
     sudo ln -s /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4 /usr/lib/x86_64-linux-gnu/libtinfo.so.5
+    
+## Fix openssl error if still happens even if you have it installed
+    git clone -b android-14.0.0_r0.81 android.googlesource.com/kernel/prebuilts/build-tools prebuilts/kernel-build-tools
 
 ## To fix GnuTLS recv error
     gnutls-bin
