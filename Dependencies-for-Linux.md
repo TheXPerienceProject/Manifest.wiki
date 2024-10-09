@@ -52,7 +52,14 @@
     lib32-zlib
 
 # CachyOS required packages (extra)
-    sudo pacman -Sy bc cpio
+    sudo pacman -Sy bc cpio base-devel multilib-devel gcc repo git lzop pngcrush schedtool gnupg gperf squashfs-tools curl ncurses perl-switch zip unzip \
+    libxslt bc rsync ccache lib32-ncurses lib32-readline 
+    
+    sudo ln -s /usr/lib32/libncurses.so.6.5 /usr/lib32/libncurses.so.5
+    sudo ln -s /usr/lib/x86_64-linux-gnu/libncurses.so.6.5 /usr/lib/x86_64-linux-gnu/libncurses.so.5
+    sudo ln -s /usr/lib32/libtinfo.so.6.5 /usr/lib32/libtinfo.so.5
+    sudo ln -s /usr/lib/x86_64-linux-gnu/libtinfo.so.6.5 /usr/lib/x86_64-linux-gnu/libtinfo.so.5
+
 
 # To install ncurses
     gpg --keyserver keyserver.ubuntu.com --recv-keys 702353E0F7E48EDB
