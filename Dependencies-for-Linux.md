@@ -49,7 +49,7 @@
 
     sudo pacman -Sy base-devel multilib-devel gcc repo git gperf sdl curl schedtool perl-switch zip unzip \
     libxslt bc rsync ccache lib32-readline lzop pngcrush imagemagick libxml2 wxgtk3 mesa libxslt fontconfig \
-    lib32-zlib
+    lib32-zlib 
 
 # CachyOS required packages (extra)
     sudo pacman -Sy bc cpio base-devel multilib-devel gcc repo git lzop pngcrush schedtool gnupg gperf squashfs-tools curl ncurses perl-switch zip unzip \
@@ -64,3 +64,4 @@
 # To install ncurses
     gpg --keyserver keyserver.ubuntu.com --recv-keys 702353E0F7E48EDB
     yay -S ncurses5-compat-libs
+    sudo pacman -Sy libxcrypt-compat
