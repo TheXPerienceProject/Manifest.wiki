@@ -51,6 +51,10 @@
     libxslt bc rsync ccache lib32-readline lzop pngcrush imagemagick libxml2 wxgtk3 mesa libxslt fontconfig \
     lib32-zlib 
 
+-- Required by 6.1 kernels on AOSP build
+
+    sudo pacman -Sy libbpf
+
 # CachyOS required packages (extra)
     sudo pacman -Sy bc cpio base-devel multilib-devel gcc repo git lzop pngcrush schedtool gnupg gperf squashfs-tools curl ncurses perl-switch zip unzip \
     libxslt bc rsync ccache lib32-ncurses lib32-readline 
