@@ -59,8 +59,16 @@
 </details>
 
 # CachyOS/Manjaro-Arch required packages
-    sudo pacman -Sy base-devel multilib-devel repo git curl rsync ccache zip unzip cpio squashfs-tools bc libbpf gnupg ncurses lib32-readline lib32-ncurses  libxml2
-    
+    sudo pacman -Sy base-devel multilib-devel repo git curl rsync ccache zip unzip cpio squashfs-tools bc libbpf gnupg ncurses lib32-readline lib32-ncurses  libxml2 
+
+<details>
+<summary><b>🛠️ # If required (cachy 202604) perl: error while loading shared libraries: libcrypt.so.1</b></summary>
+```bash
+    sudo pacman -S core/libxcrypt-compat
+```
+
+</details>
+
 <details>
 <summary><b>🛠️ Ver comandos de compatibilidad para Ncurses 5</b></summary>
 
